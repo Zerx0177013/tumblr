@@ -1,0 +1,57 @@
+ETU003918 (rohan)
+ETU004028 (andy)
+
+
+faire database (rohan et andy)
+    -user (ok)
+    -post (ok)
+    -comment (ok)
+    -like (ok)
+
+
+Pages:
+    faire connexion.php (rohan) ok
+    faire la page function.php (rohan) ok
+
+    .index.php (rohan)
+        -fonctionnalitees:
+            -faire le formulaire (ok)
+            -faire la fonction qui verifie et inject l'user dans la database(ok)
+            -faire la page de traitement (ok)
+        -affichage:
+            -faire le css (ok)
+    
+    .profil.php (rohan)
+        -fonctionnalitees:
+            -get l'id du user depuis home avec POST {ok}
+            -faire la fonction qui ajoute la pdp (wip)
+            -faire la fonction qui modifie la bio (ok)
+            -faire la fonction qui affiche les publications (ok)
+            -afficher les publications (wip)
+        -affichage:
+            -faire le css (ok)
+    
+    .home.php(andy)
+        -obtenir les publications
+            -creer une fonction getPosts(ok)
+        -compter les likes
+            -creer un compteur de like en fonction de la publication(ok)
+        -ajouter l'espace comentaires
+            -creer une fonction qui affiche les commentaires(ok)
+            -creer une fonction qui ajoute un commentaires(ok)
+        -ajouter un lien qui redirige href ver uploader.php(ok)
+
+    .uplader.php(andy)
+        -copier le modele envoye pour le formulaire
+
+Traitement:
+   .checkLogin.php(rohan)
+        -on get l'user, si il existe pas on l'ajpute dans la database (k)
+    
+    .modifyDescription.php(rohan)
+        -on obtient l'id et la description via post (k)
+        -on appelle la fonction qui modifie la description (ko)
+
+    .upload.php(andy)
+        -copier et modifier le code upload.php donne par le prof pour prendre en compte les videos(ok)
+        -faire une fonction qui ajoute le fichier dans la database(ok)
